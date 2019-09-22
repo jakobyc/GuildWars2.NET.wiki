@@ -1,5 +1,3 @@
 ```
-SkillRepository repository = new SkillRepository(apiKey);
-
-ICollection<Skill> skill = repository.GetSkills(apiKey, "skillId", "skillId", "skillId", ...);
+ICollection<Skill> skills = repository.Skills.GetSkills("skillId", "skillId", "skillId", ...);
 ```
