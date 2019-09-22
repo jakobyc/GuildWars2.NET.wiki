@@ -1,26 +1,24 @@
 ```
-CharacterRepository repository = new CharacterRepository(apiKey);
-
 // Backstory:
-Backstory backstory = repository.GetBackstory("characterName");
+Backstory backstory = client.Character.GetBackstory("characterName");
 
 // Core Information:
-Core coreInfo = repository.GetCoreInformation("characterName");
+Core coreInfo = client.Character.GetCoreInformation("characterName");
 
 // Crafting Disciplines:
-CraftingInfo craftingInfo = repository.GetCraftingInformation("characterName");
+CraftingInfo craftingInfo = client.Character.GetCraftingInformation("characterName");
 
 // Equipment:
-Equipment equipment = repository.GetEquipment("characterName");
+Equipment equipment = client.Character.GetEquipment("characterName");
 
 // Hero Points:
-ICollection<string> heroPoints = repository.GetHeroPoints("characterName");
+ICollection<string> heroPoints = client.Character.GetHeroPoints("characterName");
 
 // Inventory:
-Inventory inventory = repository.GetInventory("characterName");
+Inventory inventory = client.Character.GetInventory("characterName");
 
 // Skills:
-ICollection<Skill> pveSkills = repository.GetSkills("characterName", SkillType.PvE);
-ICollection<Skill> pvpSkills = repository.GetSkills("characterName", SkillType.PvP);
-ICollection<Skill> wvwSkills = repository.GetSkills("characterName", SkillType.WvW);
+ICollection<Skill> pveSkills = client.Character.GetSkills("characterName", SkillType.PvE);
+ICollection<Skill> pvpSkills = client.Character.GetSkills("characterName", SkillType.PvP);
+ICollection<Skill> wvwSkills = client.Character.GetSkills("characterName", SkillType.WvW);
 ```
