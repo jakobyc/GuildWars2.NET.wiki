@@ -1,63 +1,61 @@
 ```
-AccountRepository repository = new AccountRepository("apiKey");
-
 // Achievements:
-ICollection<AccountAchievement> achievements = repository.GetAchievements();
-AccountAchievement achievement = repository.GetAchievement(achievementId);
+ICollection<AccountAchievement> achievements = client.Account.GetAchievements();
+AccountAchievement achievement = client.Account.GetAchievement(achievementId);
 
 // Bank:
-ICollection<BankItem> bankItems = repository.GetBankItems();
+ICollection<BankItem> bankItems = client.Account.GetBankItems();
 
 // Dungeons:
-ICollection<string> dungeons = repository.GetCompletedDailyDungeons();
+ICollection<string> dungeons = client.Account.GetCompletedDailyDungeons();
 
 // Raids:
-ICollection<string> raids = repository.GetCompletedRaids();
+ICollection<string> raids = client.Account.GetCompletedRaids();
 
 // Dyes:
-ICollection<string> dyes = repository.GetDyes();
+ICollection<string> dyes = client.Account.GetDyes();
 
 // Finishers:
-ICollection<Finisher> finishers = repository.GetFinishers();
+ICollection<Finisher> finishers = client.Account.GetFinishers();
 
 // Gliders:
-ICollection<int> gliders = repository.GetGliders();
+ICollection<int> gliders = client.Account.GetGliders();
 
 // Home
-ICollection<Cat> cats = repository.GetHomeCats();
-ICollection<string> nodes = repository.GetHomeNodes();
+ICollection<Cat> cats = client.Account.GetHomeCats();
+ICollection<string> nodes = client.Account.GetHomeNodes();
 
 // Carriers:
-ICollection<int> carriers = repository.GetMailCarriers();
+ICollection<int> carriers = client.Account.GetMailCarriers();
 
 // Masteries:
-ICollection<Mastery> masteries = repository.GetMasteries();
-MasteryPoints points = repository.GetMasteryPoints();
+ICollection<Mastery> masteries = client.Account.GetMasteries();
+MasteryPoints points = client.Account.GetMasteryPoints();
 
 // Materials:
-ICollection<Material> materials = repository.GetMaterials();
+ICollection<Material> materials = client.Account.GetMaterials();
 
 // Miniatures:
-ICollection<string> miniatures = repository.GetMiniatures();
+ICollection<string> miniatures = client.Account.GetMiniatures();
 
 // Outfits:
-ICollection<string> outfits = repository.GetOutfits();
+ICollection<string> outfits = client.Account.GetOutfits();
 
 // Heroes:
-ICollection<int> heroes = repository.GetPvPHeroes();
+ICollection<int> heroes = client.Account.GetPvPHeroes();
 
 // Recipes:
-ICollection<string> recipes = repository.GetRecipes();
+ICollection<string> recipes = client.Account.GetRecipes();
 
 // Inventory:
-ICollection<SharedInventoryItem> items = repository.GetSharedInventoryItems();
+ICollection<SharedInventoryItem> items = client.Account.GetSharedInventoryItems();
 
 // Skins:
-ICollection<string> skins = repository.GetSkins();
+ICollection<string> skins = client.Account.GetSkins();
 
 // Titles:
-ICollection<string> titles = repository.GetTitles();
+ICollection<string> titles = client.Account.GetTitles();
 
 // Wallet:
-ICollection<WalletCurrency> wallet = repository.GetWallet();
+ICollection<WalletCurrency> wallet = client.Account.GetWallet();
 ```
